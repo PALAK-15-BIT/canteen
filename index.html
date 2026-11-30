@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Campus Bites – College Canteen</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="top">
+    <div><h1>🍴 Campus Bites</h1><p>College Canteen · Fresh, tasty and affordable meals</p></div>
+    <div class="hbtns">
+      <button class="hbtn" id="jump-btn">🛒<span class="badge" id="badge">0</span></button>
+    </div>
+  </div>
+</header>
+ 
+<main class="layout">
+  <section>
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="🔍 Search food items…" aria-label="Search food">
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="menu-grid" id="menu"></div>
+  </section>
+ 
+  <aside class="cart" id="cart">
+    <h2>🛒 Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <div class="coupon">
+      <input id="coupon" placeholder="Coupon code" aria-label="Coupon code">
+      <button id="apply-btn">Apply</button>
+    </div>
+    <p id="coupon-msg"></p>
+    <div class="bill">
+      <div><span>Subtotal</span><span id="subtotal">₹0</span></div>
+      <div class="disc"><span>Discount</span><span id="discount">−₹0</span></div>
+      <div><span>GST (5%)</span><span id="gst">₹0</span></div>
+      <div class="grand"><span>Total Bill</span><span id="total">₹0</span></div>
+    </div>
+    <div class="row">
+      <button class="order-btn" id="order-btn">Get Token</button>
+      <button class="clear-btn" id="clear-btn">Clear</button>
+    </div>
+    <p class="hint">Try <b>STUDENT10</b> (10% off) or <b>SAVE20</b> (₹20 off above ₹150)</p>
+  </aside>
+</main>
+<footer>Demo only – no login, payment or real order processing.</footer>
+ 
+<div class="toast" id="toast"></div>
+<div class="modal" id="modal"><div class="receipt" id="receipt"></div></div>
+ 
+<script src="script.js"></script>
+</body>
+</html>
+ 
